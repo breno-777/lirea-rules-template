@@ -1,8 +1,8 @@
 # Lirea Rules Template
 
 Repositório de teste para as **Fontes do usuário** do Lirea. O app não
-distribui nenhum repositório: este arquivo só existe para validar a importação,
-o catálogo de obras e a extração de capítulos.
+distribui nenhum repositório além da fonte **Lirea Library**, que também pode ser
+removida no modal de repositórios.
 
 ## Como importar
 
@@ -13,22 +13,22 @@ o catálogo de obras e a extração de capítulos.
    - `https://github.com/breno-777/lirea-rules-template`
    - `https://raw.githubusercontent.com/breno-777/lirea-rules-template/main/index.json`
 
-A fonte **Lirea Testes (Madara)** aparece com um carrossel de obras. Tocar em
-“ver mais” abre o catálogo completo da fonte, e um card abre a obra no Web
-Explorer.
+A fonte **Lirea Library** aparece com um carrossel de obras. Tocar em “ver mais”
+abre o catálogo completo da fonte, e um card abre a obra no Web Explorer.
 
 ## Formato v2
 
 ```json
 {
   "schemaVersion": 2,
-  "repository": { "name": "Minhas fontes", "author": "você", "updatedAt": "2026-11-28" },
+  "repository": { "name": "Minhas fontes", "author": "você", "updatedAt": "2026-11-29" },
   "sites": [
     {
-      "name": "Lirea Testes (Madara)",
+      "name": "Lirea Library",
       "host": "lirea.me",
-      "url": "https://lirea.me/testes/",
-      "listUrl": "https://lirea.me/testes/",
+      "url": "https://lirea.me/library/",
+      "icon": "https://lirea.me/media/app-icon.png",
+      "listUrl": "https://lirea.me/library/",
       "workItemSelector": ".page-item-detail",
       "workLinkSelector": "h3.h5 a",
       "workTitleSelector": "h3.h5 a",
@@ -49,6 +49,7 @@ Explorer.
 | `host` | sim | só o domínio: sem `https://`, caminho, porta ou `www.` |
 | `name` | não | rótulo exibido no card |
 | `url` | não | página inicial da fonte (HTTPS) |
+| `icon` | não | ícone exibido na lista de fontes (HTTPS) |
 | `listUrl` | não | página da lista de obras (HTTPS) |
 | `workItemSelector` | com `listUrl` | um card de obra |
 | `workLinkSelector` | com `listUrl` | link da obra dentro do card |
@@ -67,7 +68,7 @@ Regras práticas:
 
 ## Fonte real de teste
 
-A fonte `lirea.me` aponta para `https://lirea.me/testes/`, uma página no layout
+A fonte `lirea.me` aponta para `https://lirea.me/library/`, uma página no layout
 Madara com a obra **Mage & Blade**. O seletor de capítulos
 `.wp-manga-chapter a` funciona na página da obra.
 
