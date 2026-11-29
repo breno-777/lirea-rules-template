@@ -24,6 +24,13 @@
       "name": "Exemplo — novel",
       "host": "example.net",
       "chapterSelector": "ul.chapters li > a"
+    },
+    {
+      "name": "Lirea Testes (Madara)",
+      "host": "lirea.me",
+      "chapterSelector": ".wp-manga-chapter a",
+      "titleSelector": ".wp-manga-chapter a",
+      "dateSelector": ".chapter-release-date"
     }
   ]
 }

@@ -57,6 +57,24 @@ Regras práticas:
 - host repetido é ignorado (o primeiro vence);
 - um repositório inválido é rejeitado por inteiro — não há importação parcial.
 
+## Fonte real de teste
+
+O repositório já inclui uma regra para `lirea.me` (página `/testes/`, layout
+Madara). Ela usa:
+
+```json
+{
+  "name": "Lirea Testes (Madara)",
+  "host": "lirea.me",
+  "chapterSelector": ".wp-manga-chapter a",
+  "titleSelector": ".wp-manga-chapter a",
+  "dateSelector": ".chapter-release-date"
+}
+```
+
+Abra `https://lirea.me/testes/` e depois a obra `Mage & Blade` para validar a
+extração dos capítulos.
+
 ## Editar para testar
 
 Troque `host` pelos domínios que você quer validar e ajuste os seletores ao HTML
