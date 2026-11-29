@@ -1,11 +1,24 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "repository": {
     "name": "Lirea Rules Template",
     "author": "breno-777",
     "updatedAt": "2026-11-28"
   },
-  "rules": [
+  "sites": [
+    {
+      "name": "Lirea Testes (Madara)",
+      "host": "lirea.me",
+      "url": "https://lirea.me/testes/",
+      "listUrl": "https://lirea.me/testes/",
+      "workItemSelector": ".page-item-detail",
+      "workLinkSelector": "h3.h5 a",
+      "workTitleSelector": "h3.h5 a",
+      "workCoverSelector": ".item-thumb img",
+      "chapterSelector": ".wp-manga-chapter a",
+      "titleSelector": ".wp-manga-chapter a",
+      "dateSelector": ".chapter-release-date"
+    },
     {
       "name": "Exemplo — mangá",
       "host": "example.com",
@@ -19,18 +32,6 @@
       "chapterSelector": "[data-chapter] a",
       "titleSelector": "[data-chapter] .title",
       "dateSelector": "[data-chapter] .date"
-    },
-    {
-      "name": "Exemplo — novel",
-      "host": "example.net",
-      "chapterSelector": "ul.chapters li > a"
-    },
-    {
-      "name": "Lirea Testes (Madara)",
-      "host": "lirea.me",
-      "chapterSelector": ".wp-manga-chapter a",
-      "titleSelector": ".wp-manga-chapter a",
-      "dateSelector": ".chapter-release-date"
     }
   ]
 }
