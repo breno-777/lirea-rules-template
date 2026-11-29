@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "repository": {
+    "name": "Lirea Rules Template",
+    "author": "breno-777",
+    "updatedAt": "2026-11-28"
+  },
+  "rules": [
+    {
+      "name": "Exemplo — mangá",
+      "host": "example.com",
+      "chapterSelector": ".chapter-list a",
+      "titleSelector": ".chapter-title",
+      "dateSelector": "time"
+    },
+    {
+      "name": "Exemplo — webtoon",
+      "host": "example.org",
+      "chapterSelector": "[data-chapter] a",
+      "titleSelector": "[data-chapter] .title",
+      "dateSelector": "[data-chapter] .date"
+    },
+    {
+      "name": "Exemplo — novel",
+      "host": "example.net",
+      "chapterSelector": "ul.chapters li > a"
+    }
+  ]
+}
